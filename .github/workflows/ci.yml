@@ -14,7 +14,7 @@ jobs:
     name: PowerShell (PSScriptAnalyzer + Pester)
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Install modules
         shell: pwsh
@@ -45,12 +45,12 @@ jobs:
     name: Bicep (build + lint)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Install Bicep CLI
         run: |
-          curl -sSLo bicep https://github.com/Azure/bicep/releases/latest/download/bicep-linux-x64
-          chmod +x bicep && sudo mv bicep /usr/local/bin/bicep
+          curl -sSLo "$RUNNER_TEMP/bicep" https://github.com/Azure/bicep/releases/latest/download/bicep-linux-x64
+          chmod +x "$RUNNER_TEMP/bicep" && sudo mv "$RUNNER_TEMP/bicep" /usr/local/bin/bicep
           bicep --version
 
       - name: Build and lint every template
@@ -67,7 +67,7 @@ jobs:
     name: Terraform (fmt + validate + tflint)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - uses: hashicorp/setup-terraform@v3
 
@@ -95,9 +95,9 @@ jobs:
     name: Python (ruff + pytest)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 
