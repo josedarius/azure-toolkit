@@ -1,0 +1,23 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform.lock.hcl
+crash.log
+
+# Bicep build output
+*.json.bak
+bicep/**/*.json
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# Reports produced by scripts
+*.csv
+reports/
+
+.DS_Store
+.vscode/
