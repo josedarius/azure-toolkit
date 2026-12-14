@@ -28,6 +28,7 @@
     ./Get-UntaggedResourceGroup.ps1 -ManagementGroup landingzones -Path ./untagged.csv
 
 .NOTES
+    Author: Darius James
     Blog post: https://cloudwithdarius.de/blog/tagging-that-survives-real-teams/
 #>
 [CmdletBinding()]

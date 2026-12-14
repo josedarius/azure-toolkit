@@ -28,6 +28,7 @@
     ./Get-OrphanedResource.ps1 -Type Disk, PublicIp -Path ./orphans.csv
 
 .NOTES
+    Author: Darius James
     Needs Az.ResourceGraph and Reader access.
 #>
 [CmdletBinding()]

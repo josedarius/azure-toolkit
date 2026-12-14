@@ -7,10 +7,13 @@
 //     --location westeurope --template-file main.bicep
 //
 // Blog post: https://cloudwithdarius.de/blog/tagging-that-survives-real-teams/
+//
+// Author: Darius James · https://cloudwithdarius.de
 
 targetScope = 'managementGroup'
 
 metadata name = 'Required tags with inheritance'
+metadata author = 'Darius James'
 metadata description = 'Requires tags on resource groups and inherits them onto resources.'
 
 @description('Region for the managed identities used by the Modify assignments.')

@@ -12,6 +12,7 @@ Usage:
     az login
     python python/finops/untagged_resource_groups.py --tag Owner --tag CostCenter --csv out.csv
 
+Author: Darius James
 Blog post: https://cloudwithdarius.de/blog/tagging-that-survives-real-teams/
 """
 

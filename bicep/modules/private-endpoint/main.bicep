@@ -2,8 +2,11 @@
 // A record in the central privatelink.* zone automatically.
 //
 // Blog post: https://cloudwithdarius.de/blog/private-endpoints-dns-at-scale/
+//
+// Author: Darius James · https://cloudwithdarius.de
 
 metadata name = 'Private Endpoint with DNS zone group'
+metadata author = 'Darius James'
 metadata description = 'Creates a Private Endpoint for one sub-resource and registers it in a central Private DNS zone.'
 
 @description('Name of the Private Endpoint, for example pe-stdemo01-blob.')
