@@ -4,6 +4,7 @@ Scripts for PowerShell 7 and the Az modules. Run any of them with `-?` or `Get-H
 
 | Script | Needs | Permissions |
 | --- | --- | --- |
+| `networking/Find-OverlappingAddressSpace.ps1` | Az.ResourceGraph | Reader |
 | `networking/Test-PrivateEndpointDns.ps1` | Windows (uses `Resolve-DnsName`) | None, it only queries DNS |
 | `governance/Get-UntaggedResourceGroup.ps1` | Az.ResourceGraph | Reader |
 | `governance/Show-AzureHierarchy.ps1` | Az.Resources | Management Group Reader |

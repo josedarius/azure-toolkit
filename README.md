@@ -12,6 +12,7 @@ cleaned up so you can use them in your own environment.
 
 | Area | Path | What it does |
 | --- | --- | --- |
+| Networking | [`powershell/networking/Find-OverlappingAddressSpace.ps1`](powershell/networking/Find-OverlappingAddressSpace.ps1) | Finds VNets with overlapping IPv4 ranges, or checks a planned range before you use it |
 | Networking | [`powershell/networking/Test-PrivateEndpointDns.ps1`](powershell/networking/Test-PrivateEndpointDns.ps1) | Checks that Private Endpoint names resolve to private IPs, from wherever you run it |
 | Governance | [`powershell/governance/Get-UntaggedResourceGroup.ps1`](powershell/governance/Get-UntaggedResourceGroup.ps1) | Lists resource groups missing required tags, across every subscription |
 | Governance | [`powershell/governance/Show-AzureHierarchy.ps1`](powershell/governance/Show-AzureHierarchy.ps1) | Prints the management group and subscription tree of a tenant |
