@@ -3,8 +3,11 @@
 // Private Resolver, so they do not need their own links.
 //
 // Blog post: https://cloudwithdarius.de/blog/private-endpoints-dns-at-scale/
+//
+// Author: Darius James · https://cloudwithdarius.de
 
 metadata name = 'Central Private DNS zones'
+metadata author = 'Darius James'
 metadata description = 'Creates privatelink.* zones and links them to the hub virtual network.'
 
 @description('Resource ID of the hub virtual network.')

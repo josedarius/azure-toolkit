@@ -21,6 +21,7 @@
     ./Start-TagRemediation.ps1 -ManagementGroupName landingzones -WhatIf
 
 .NOTES
+    Author: Darius James
     Needs Az.Resources and Az.PolicyInsights, and Resource Policy Contributor (or higher)
     on the management group.
 #>

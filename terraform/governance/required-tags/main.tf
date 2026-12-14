@@ -1,6 +1,8 @@
 # Required tags: deny resource groups without them, inherit them onto resources.
 #
 # Blog post: https://cloudwithdarius.de/blog/tagging-that-survives-real-teams/
+#
+# Author: Darius James · https://cloudwithdarius.de
 
 locals {
   require_tag_on_rg   = "/providers/Microsoft.Authorization/policyDefinitions/96670d01-0a4d-4649-9c89-2d3abc0a5025"

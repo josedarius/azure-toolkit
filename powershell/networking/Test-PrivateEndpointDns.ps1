@@ -30,6 +30,7 @@
         Where-Object { -not $_.Private }
 
 .NOTES
+    Author: Darius James
     Blog post: https://cloudwithdarius.de/blog/private-endpoints-dns-at-scale/
 #>
 [CmdletBinding()]

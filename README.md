@@ -15,6 +15,7 @@ cleaned up so you can use them in your own environment.
 | Networking | [`powershell/networking/Test-PrivateEndpointDns.ps1`](powershell/networking/Test-PrivateEndpointDns.ps1) | Checks that Private Endpoint names resolve to private IPs, from wherever you run it |
 | Governance | [`powershell/governance/Get-UntaggedResourceGroup.ps1`](powershell/governance/Get-UntaggedResourceGroup.ps1) | Lists resource groups missing required tags, across every subscription |
 | Governance | [`powershell/governance/Start-TagRemediation.ps1`](powershell/governance/Start-TagRemediation.ps1) | Starts remediation tasks for tag inheritance policies, with `-WhatIf` |
+| Identity | [`powershell/identity/Get-PrivilegedRoleAssignment.ps1`](powershell/identity/Get-PrivilegedRoleAssignment.ps1) | Standing Owner and admin access, with direct-user, guest and orphaned assignments flagged |
 | FinOps | [`powershell/finops/Get-OrphanedResource.ps1`](powershell/finops/Get-OrphanedResource.ps1) | Finds unattached disks, unused public IPs, orphaned NICs and unassociated NSGs |
 | Networking | [`bicep/modules/private-dns-zones`](bicep/modules/private-dns-zones) | Central `privatelink.*` zones linked to the hub |
 | Networking | [`bicep/modules/private-endpoint`](bicep/modules/private-endpoint) | Private Endpoint with a DNS zone group |

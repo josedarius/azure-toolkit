@@ -2,6 +2,8 @@
 # central privatelink.* zone for you.
 #
 # Blog post: https://cloudwithdarius.de/blog/private-endpoints-dns-at-scale/
+#
+# Author: Darius James · https://cloudwithdarius.de
 
 resource "azurerm_private_endpoint" "this" {
   name                          = var.name
