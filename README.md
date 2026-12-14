@@ -17,6 +17,7 @@ cleaned up so you can use them in your own environment.
 | Governance | [`powershell/governance/Get-UntaggedResourceGroup.ps1`](powershell/governance/Get-UntaggedResourceGroup.ps1) | Lists resource groups missing required tags, across every subscription |
 | Governance | [`powershell/governance/Show-AzureHierarchy.ps1`](powershell/governance/Show-AzureHierarchy.ps1) | Prints the management group and subscription tree of a tenant |
 | Governance | [`powershell/governance/Start-TagRemediation.ps1`](powershell/governance/Start-TagRemediation.ps1) | Starts remediation tasks for tag inheritance policies, with `-WhatIf` |
+| Governance | [`powershell/governance/Get-PolicyComplianceSummary.ps1`](powershell/governance/Get-PolicyComplianceSummary.ps1) | Compliance by assignment and rule, worst first, to decide when to switch enforcement on |
 | Identity | [`powershell/identity/Get-PrivilegedRoleAssignment.ps1`](powershell/identity/Get-PrivilegedRoleAssignment.ps1) | Standing Owner and admin access, with direct-user, guest and orphaned assignments flagged |
 | FinOps | [`powershell/finops/Get-OrphanedResource.ps1`](powershell/finops/Get-OrphanedResource.ps1) | Finds unattached disks, unused public IPs, orphaned NICs and unassociated NSGs |
 | FinOps | [`powershell/finops/Get-CostBreakdown.ps1`](powershell/finops/Get-CostBreakdown.ps1) | Month-to-date cost by resource group, service, region or tag, with untagged spend called out |
