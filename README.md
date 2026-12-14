@@ -19,6 +19,7 @@ cleaned up so you can use them in your own environment.
 | Governance | [`powershell/governance/Start-TagRemediation.ps1`](powershell/governance/Start-TagRemediation.ps1) | Starts remediation tasks for tag inheritance policies, with `-WhatIf` |
 | Identity | [`powershell/identity/Get-PrivilegedRoleAssignment.ps1`](powershell/identity/Get-PrivilegedRoleAssignment.ps1) | Standing Owner and admin access, with direct-user, guest and orphaned assignments flagged |
 | FinOps | [`powershell/finops/Get-OrphanedResource.ps1`](powershell/finops/Get-OrphanedResource.ps1) | Finds unattached disks, unused public IPs, orphaned NICs and unassociated NSGs |
+| Security | [`powershell/security/Get-StorageAccountFinding.ps1`](powershell/security/Get-StorageAccountFinding.ps1) | Flags storage accounts with open networks, shared keys, old TLS, anonymous blobs or HTTP |
 | Networking | [`bicep/modules/private-dns-zones`](bicep/modules/private-dns-zones) | Central `privatelink.*` zones linked to the hub |
 | Networking | [`bicep/modules/private-endpoint`](bicep/modules/private-endpoint) | Private Endpoint with a DNS zone group |
 | Governance | [`bicep/governance/required-tags`](bicep/governance/required-tags) | Required tags on resource groups, inherited onto resources |
