@@ -21,6 +21,7 @@ cleaned up so you can use them in your own environment.
 | Identity | [`powershell/identity/Get-PrivilegedRoleAssignment.ps1`](powershell/identity/Get-PrivilegedRoleAssignment.ps1) | Standing Owner and admin access, with direct-user, guest and orphaned assignments flagged |
 | FinOps | [`powershell/finops/Get-OrphanedResource.ps1`](powershell/finops/Get-OrphanedResource.ps1) | Finds unattached disks, unused public IPs, orphaned NICs and unassociated NSGs |
 | FinOps | [`powershell/finops/Get-CostBreakdown.ps1`](powershell/finops/Get-CostBreakdown.ps1) | Month-to-date cost by resource group, service, region or tag, with untagged spend called out |
+| Migration | [`powershell/migration/Get-DependencyGroup.ps1`](powershell/migration/Get-DependencyGroup.ps1) | Groups servers that talk to each other from an Azure Migrate dependency export, so they move in the same wave |
 | Security | [`powershell/security/Get-StorageAccountFinding.ps1`](powershell/security/Get-StorageAccountFinding.ps1) | Flags storage accounts with open networks, shared keys, old TLS, anonymous blobs or HTTP |
 | Networking | [`bicep/modules/private-dns-zones`](bicep/modules/private-dns-zones) | Central `privatelink.*` zones linked to the hub |
 | Networking | [`bicep/modules/private-endpoint`](bicep/modules/private-endpoint) | Private Endpoint with a DNS zone group |
