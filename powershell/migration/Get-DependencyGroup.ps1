@@ -73,8 +73,8 @@ foreach ($column in $SourceColumn, $TargetColumn) {
     }
 }
 
-function Test-Excluded([string] $Name) {
-    foreach ($pattern in $ExcludeServer) { if ($Name -like $pattern) { return $true } }
+function Test-Excluded([string] $Name, [string[]] $Pattern) {
+    foreach ($p in $Pattern) { if ($Name -like $p) { return $true } }
     return $false
 }
 
@@ -93,7 +93,7 @@ foreach ($row in $rows) {
     $source = ([string]$row.$SourceColumn).Trim().ToLowerInvariant()
     $target = ([string]$row.$TargetColumn).Trim().ToLowerInvariant()
     if (-not $source -or -not $target -or $source -eq $target) { continue }
-    if ((Test-Excluded $source) -or (Test-Excluded $target)) { continue }
+    if ((Test-Excluded $source $ExcludeServer) -or (Test-Excluded $target $ExcludeServer)) { continue }
     if ($IgnorePort.Count -and $row.PSObject.Properties.Name -contains $PortColumn) {
         $port = 0
         if ([int]::TryParse([string]$row.$PortColumn, [ref]$port) -and $IgnorePort -contains $port) { continue }
